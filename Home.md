@@ -1,3 +1,10 @@
-Welcome to the JSX wiki!
+Welcome to JSX
 
-    console.log("Hello, world!);
+## Pages
+
+* [Resources](Resources)
+* [References](References)
+
+
+
+

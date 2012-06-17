@@ -1,0 +1,28 @@
+In addition to [examples distributed with the JSX compiler](http://github.com/jsx/JSX), there are articles , examples, and other resources on JSX.
+
+Feel free to add your examples or articles which introduces your examples. It will be best if there is a demo page about your code.
+
+## Graphics
+
+* [Curvature Sakura](http://jsdo.it/sasaplus1/yREo) canvas2d with textures
+* [Mandelbrot Set with WebGL](http://d.hatena.ne.jp/santarh/20120607/1339092287)
+* [Mandelbrot Set with Canvas2D](http://d.hatena.ne.jp/Vieno/20120607/1339096872)
+* [A Canvas2d Animation](http://blog.livedoor.jp/xaicron/archives/53935413.html)
+* [A Toon Shader with WebGL](http://jsdo.it/totetero/jsxtest)
+
+## Mathematics
+
+* [Random Generator with Mersenne Twister](https://github.com/jsx/jsx-random-generator)
+* [DFT: Discrete Fourier Transform](http://blog.mesh.cx/2012/06/jsxdft_15.html)
+
+## Benchmarks
+
+* [AOBench on JSX](http://kioku.sys-k.net/aobench_jsx/)
+* [SunSpider Benchmark on JSX](https://github.com/mzp/sunspider-jsx)
+
+## Other resources
+
+* [jsx-mode.el](https://github.com/jsx/jsx-mode.el) - emacs major mode for JSX
+* [jsx.vim](https://github.com/jsx/jsx.vim) - vim support for JSX
+* [TextMate Bundle for JSX](https://github.com/andrespagella/JSX-TextMate-Bundle)
+* [JSX support for Sprockets](https://github.com/uu59/sprockets-jsx) ([gem](http://rubygems.org/gems/sprockets-jsx))

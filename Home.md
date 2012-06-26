@@ -1,5 +1,7 @@
 ## Documents
 
+The pages below cover the aspects of the language that has not been described in the [tutorial](http://jsx.github.com/tutorial.html).
+
 * [Built-in Types](wiki/Built-in-Types)
 * Operators
 * [Inheritance Model](wiki/Inheritance-Model)

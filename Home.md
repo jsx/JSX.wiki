@@ -2,6 +2,7 @@ This wiki pages are open for anyone. Feel free to create and update pages.
 
 ## Documents
 
+* [Inheritance Model](wiki/Inheritance-Model)
 * [Using the Profiler](wiki/Using-the-Profiler)
 
 ## Links

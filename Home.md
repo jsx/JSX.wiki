@@ -1,5 +1,3 @@
-This wiki pages are open for anyone. Feel free to create and update pages.
-
 ## Documents
 
 * [Built-in Types](wiki/Built-in-Types)

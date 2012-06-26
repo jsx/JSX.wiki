@@ -2,6 +2,7 @@ This wiki pages are open for anyone. Feel free to create and update pages.
 
 ## Documents
 
+* [Built-in Types](wiki/Built-in-Types)
 * [Inheritance Model](wiki/Inheritance-Model)
 * [Using the Profiler](wiki/Using-the-Profiler)
 

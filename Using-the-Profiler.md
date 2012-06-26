@@ -16,7 +16,7 @@ The code will post the gathered profile after 10 seconds (10,000 milliseconds) t
 
 ## 2. compile the code with --profile option
 
-    % jsx --profile myapp.jsx
+    % jsx --profile --release myapp.jsx
 
 ## 3. run the profile server
 

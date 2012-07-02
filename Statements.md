@@ -13,19 +13,20 @@ Following types of statements are supported by JSX.  The differences from JavaSc
 |return;|returns void|
 |return _expr_;|returns the result of the _expr_|
 |if (_expr_) _statement_ [else _statement_]|if statement|
-|delete _expr_;|deletes the property of a Map returned by the _expr_|
+|var _varname_[ = _expr_][, _varname2_ = _expr2_, ...];|variable declaration|
 |break;|exits from the inner-most loop or switch statement|
 |break _LABEL_;|exits to the loop or switch statement with label _LABEL_|
 |continue;|skips to the end of the loop statement|
 |continue _LABEL_;|skip to the end of the loop statement with label _LABEL_|
-|[_LABEL_:]do _statement_ while (_expr_);|do-while statement|
-|[_LABEL_:]for (_expr_ in _expr_) _statement_|for-in statement|
+|[_LABEL_:]do _statement_ while (_expr_);||
+|[_LABEL_:]for (_expr_ in _expr_) _statement_||
 |[_LABEL_:]for (var _varname_ in _expr_) _statement_||
-|[_LABEL_:]for (_expr_; _expr_; _expr_) _statement_|for statement|
+|[_LABEL_:]for (_expr_; _expr_; _expr_) _statement_||
 |[_LABEL_:]for (var _varname_ = _expr_; _expr_; _expr_) _statement_||
-|[_LABEL_:]while (_expr_) _statement_|while statement|
-|[_LABEL_:]switch (_expr_) _statement_|switch statement|
-|case _expr_:_statement_|case statement|
-|default:_statement_|default statement|
+|[_LABEL_:]while (_expr_) _statement_||
+|[_LABEL_:]switch (_expr_) _statement_||
+|case _expr_:_statement_||
+|default:_statement_||
+|delete _expr_;|deletes the property of a Map returned by the _expr_|
 |super(...);|calls the constructor of the super class|
-|try { _statement_* } [catch (_varname_ : _type_) { _statement_* }]* [finally { _statement_* }]|try-catch-finally statement|
+|try { _statement_* } [catch (_varname_ : _type_) { _statement_* }]* [finally { _statement_* }]|catch statement can be nested|

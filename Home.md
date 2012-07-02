@@ -11,7 +11,7 @@ JSX is a statically-typed, class-based object oriented programming language.  Th
 * [Built-in Types](wiki/Built-in-Types)
 * [Literals](wiki/Literals)
 * [Operators](wiki/Operators)
-* Expressions and Statements
+* [Statements](wiki/Statements)
 * Functions
 * [Class, Interface, and Mixin](wiki/Class,-Interface,-and-Mixin)
 * [Templates](wiki/Templates)

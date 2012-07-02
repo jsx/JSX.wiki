@@ -1,4 +1,10 @@
-The operators of JSX are mostly the same to those in JavaScript (ECMA-262 3rd edition), however some restrictions have been introduced.  For example, arithmetic operators only accept numbers (or ints) as their operands.
+The operators of JSX are the same to those in JavaScript (ECMA-262 3rd edition) except for the following changes.
+
+* types of the operands accepted by the operators are more restrictive
+* logical operators (&& ||) return boolean
+* binary _?:_ operator has been introduced (to cover the use of || in JavaScript to return non-boolean values)
+* introduction of the _as_ operator
+* _delete_ is a statement instead of an operator
 
 The table below lists the operators supported by JSX.
 

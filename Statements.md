@@ -2,9 +2,9 @@
 |---------|-----------|
 |;|empty statement|
 |_expr_;|evaluates the _expr_|
-|super(...);|calls the constructor of the super class|
-|return _expr_;|returns the result of the _expr_|
 |return;|returns void|
+|return _expr_;|returns the result of the _expr_|
+|if (_expr_) _statement_ [else _statement_]|if statement|
 |delete _expr_;|deletes the property of a Map returned by the _expr_|
 |break;|exits from the inner-most loop or switch statement|
 |break _LABEL_;|exits to the loop or switch statement with label _LABEL_|
@@ -16,8 +16,8 @@
 |[_LABEL_:]for (_expr_; _expr_; _expr_) _statement_|for statement|
 |[_LABEL_:]for (var _varname_ = _expr_; _expr_; _expr_) _statement_||
 |[_LABEL_:]while (_expr_) _statement_|while statement|
-|if (_expr_) _statement_ [else _statement_]|if statement|
 |[_LABEL_:]switch (_expr_) _statement_|switch statement|
 |case _expr_:_statement_|case statement|
 |default:_statement_|default statement|
+|super(...);|calls the constructor of the super class|
 |try { _statement_* } [catch (_varname_ : _type_) { _statement_* }]* [finally { _statement_* }]|try-catch-finally statement|

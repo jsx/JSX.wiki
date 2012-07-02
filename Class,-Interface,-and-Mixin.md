@@ -33,6 +33,14 @@ The example below defines a class called _Human_ with a member variable __name_,
 
 ### Member Function
 
+A member function is defined by either of the following form.  Arguments should have their types being annotated.  The type after the closing parenthesis at the end of the argument list designates the return type of the function.  Function that is not attributed _abstract_ should have body.  Function that is attributed _abstract_ may have body.
+
+    // function with body
+    attribute... function funcname([arg1 : type[, arg2 : type, ...]]) : type { statement* }
+    
+    // function without body
+    attribute... function funcname([arg1 : type[, arg2 : type, ...]]) : type;
+
 A function may have the following attributes set.
 
 |Name|Description|

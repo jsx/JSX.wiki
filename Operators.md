@@ -1,6 +1,8 @@
-The operators of JSX are mostly the same to those in JavaScript (ECMA-262 3rd edition).
+The operators of JSX are mostly the same to those in JavaScript (ECMA-262 3rd edition), however some restrictions have been introduced.  For example, arithmetic operators only accept numbers (or ints) as their operands.
 
-## List of Operators by Precedence
+The table below lists the operators supported by JSX.
+
+### List of Operators by Precedence
 
 |Operator|Returned Type|Operand Type(s)|Note|
 |--------|-------------|---------------|-----|

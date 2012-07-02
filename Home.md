@@ -9,7 +9,7 @@ This wiki supplements the documents of JSX available on [jsx.github.com](http://
 
 ## Other Documents
 
-* [Tutorial](http://jsx.github.com/tutorial.html).
+* [Tutorial](http://jsx.github.com/tutorial.html)
 * [Using the Profiler](wiki/Using-the-Profiler)
 
 ## Links

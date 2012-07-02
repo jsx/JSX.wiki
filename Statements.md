@@ -15,7 +15,7 @@
 |[_LABEL_:]for (var _varname_ in _expr_) _statement_||
 |[_LABEL_:]for (_expr_; _expr_; _expr_) _statement_|for statement|
 |[_LABEL_:]for (var _varname_ = _expr_; _expr_; _expr_) _statement_||
-|[_LABEL_:]while (var _varname_ = _expr_; _expr_|while statement|
+|[_LABEL_:]while (_expr_) _statement_|while statement|
 |if (_expr_) _statement_ [else _statement_]|if statement|
 |[_LABEL_:]switch (_expr_) _statement_|switch statement|
 |case _expr_:_statement_|case statement|

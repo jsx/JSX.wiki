@@ -2,7 +2,7 @@ Literals of JSX is mostly the same to that of JavaScript.
 
 ## Keywords
 
-|Literal|Description|
+|Keyword|Description|
 |-------|-----------|
 |null [: type]|declares null, may have the type attributed|
 |false|a boolean constant|

@@ -54,5 +54,5 @@ The table below lists the operators supported by JSX.
 |x ? y : z|typeof y||returned types of y and z should be equal|
 |x ?: y|typeof x||returned types of x and y should be equal|
 |x = y|typeof x||type of y should be convertible to type of x|
-|x op= y|typeof x||op can be any of: * / % + - &lt;&lt; >> >>> & ^ &#124;|
+|x _op_= y|typeof x|same as _op_, except that x cannot be a wrapper object|op can be any of: * / % + - &lt;&lt; >> >>> & ^ &#124;|
 |x, y|typeof y|||

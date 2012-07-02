@@ -19,6 +19,18 @@ A class may have the following attributes set.
 
 An user-defined class may have zero ore more functions or variables.
 
+The example below defines a class called _Human_ with a member variable __name_, constructor function that takes a string as an argument, and a non-static member function (i.e. method) called _say_, that does not take any arguments and returns _void_).
+
+    class Human {
+        var _name : string;
+        function constructor(name : string) {
+            this._name = name;
+        }
+        function say() : void {
+            log "My name is " + this._name;
+        }
+    }
+
 ### Member Function
 
 A function may have the following attributes set.

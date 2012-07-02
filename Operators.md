@@ -36,6 +36,7 @@ The table below lists the operators supported by JSX.
 |x &lt;= y|_boolean_|_number_, _int_, _string_||
 |x > y|_boolean_|_number_, _int_, _string_||
 |x >= y|_boolean_|_number_, _int_, _string_||
+|x in y|_boolean_|x: _string_, y: Map.&lt;T>||
 |x == y|_boolean_|_boolean_, _number_, _int_, _string_, _Object_||
 |x != y|_boolean_|_boolean_, _number_, _int_, _string_, _Object_||
 |x & y|_int_|_number_ or _int_||

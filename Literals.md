@@ -48,4 +48,4 @@ Identical to JavaScript.
     var s = "a0b1c".replace(/[a-z]/g, (ch) -> ch.toUpperCase());
     log s; // A0B1C
 
-See also: _Member Functions_ in [Class, Interface, and Mixin](wiki/Class,-Interface,-and-Mixin).
+See also: _Member Functions_ in [Class, Interface, and Mixin](Class,-Interface,-and-Mixin).

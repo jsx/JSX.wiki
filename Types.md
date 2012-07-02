@@ -1,4 +1,4 @@
-This page explains the built-in types of JSX.
+This page explains the types of JSX.
 
 ## Primitive Types
 
@@ -19,17 +19,21 @@ Primitive types are non-nullable.
 
 They are returned by [] operators of Array.&lt;primitive_type> and Map.&lt;primitive_type>.
 
-## Object Types
+## Built-in Types
+
+The types below are the built-in object types of JSX.  Objects types are nullable.
 
 * Object
 * Array.&lt;T>
 * Map.&lt;T>
 * JSX
 
-Objects types are nullable.
-
 ## Variant Type
 
 * variant
 
 A variant can hold any type of data (including null).  To use the data, explicit cast to other data types is necessary.
+
+## User-defined Types
+
+Users may define a new class by extending the Object class, or by declaring an interface or a mixin.  See [Class, Interface, and Mixin](Class,-Interface,-and-Mixin).

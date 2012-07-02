@@ -65,12 +65,30 @@ An ordinary member variable may have the following attributes set.
 |Name|Description|
 |----|-----------|
 |abstract|declares that the variable should be defined in a class that extends the class|
-|static|declares thet tha variable is static|
+|static|declares that the variable is static|
 
-# Interface
+### Referring to Members
+
+Member functions and variables can be referred to by applying the "." operator against a class name (for static members) or against a variable of the class type (or _this_).
+
+    // refers to a static variable
+    _Klass_.static_var
+    
+    // calls a static function
+    _Klass_.static_func(...)
+    
+    // refers to a non-static variable
+    _instance_.var
+    this.var // only within a non-static function
+    
+    // calls a non-static function (i.e. method)
+    _instance_.func()
+    this.func() // only within a non-static function
+
+## Interface
 
 An interface in JSX is similar to that of Java, except for the fact that it may have _abstract_ variables.  All the non-static functions are implicitly marked as _abstract_, and they cannot have bodies.  An interface may _implement_ other intefaces.
 
-# Mixin
+## Mixin
 
 Mixin is provided so that implementations can be shared between classes.  Mixins may _implement_ interfaces or other mixins.  It may have functions with body or non-_abstract_ variables.

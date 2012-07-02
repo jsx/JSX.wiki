@@ -26,7 +26,7 @@ A function may have the following attributes set.
 |abstract|declares that the function should be overridden by a class that extends the class|
 |final|declares that the function may not be overridden|
 |static|declares that the function is static|
-|override|declares that the definition of the function is overriding an definition in the extended class (or implemented interface or mixin)|
+|override|declares that the definition of the function is overriding an definition in the extended class (or implemented interface or mixin).  A function overriding an existing function should have the attribute set|
 
 A variable may have the following attributes set.
 

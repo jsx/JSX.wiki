@@ -1,12 +1,15 @@
 This wiki supplements the documents of JSX available on [jsx.github.com](http://jsx.github.com/).
 
-## Documents
-
-The pages below cover the aspects of the language that has not been described in the [tutorial](http://jsx.github.com/tutorial.html).
+## Language Reference
 
 * [Built-in Types](wiki/Built-in-Types)
 * [Operators](wiki/Operators)
 * [Class, Interface, and Mixin](wiki/Class,-Interface,-and-Mixin)
+* [Templates](wiki/Templates)
+
+## Other Documents
+
+* [Tutorial](http://jsx.github.com/tutorial.html).
 * [Using the Profiler](wiki/Using-the-Profiler)
 
 ## Links

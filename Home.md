@@ -7,7 +7,6 @@ The pages below cover the aspects of the language that has not been described in
 * [Built-in Types](wiki/Built-in-Types)
 * [Operators](wiki/Operators)
 * [Class, Interface, and Mixin](wiki/Class,-Interface,-and-Mixin)
-* [Inheritance Model](wiki/Inheritance-Model)
 * [Using the Profiler](wiki/Using-the-Profiler)
 
 ## Links

@@ -1,6 +1,7 @@
 |Statement|Description|
 |---------|-----------|
 |;|empty statement|
+|{ _statement_* }|block statement|
 |_expr_;|evaluates the _expr_|
 |return;|returns void|
 |return _expr_;|returns the result of the _expr_|

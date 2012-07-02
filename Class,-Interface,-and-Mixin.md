@@ -1,0 +1,44 @@
+JSX adopts a single-root, single-inheritance class model with support for interfaces and mixins.
+
+## Class
+
+A class in JSX have following characteristics.
+
+* all classes derive from the built-in _Object_ class
+* single inheritance using the _extend_ keyword
+* more than one interfaces and mixins can be _implemented_
+
+A class may have the following attributes set.
+
+|Name|Description|
+|----|-----------|
+|abstract|a class with abstract methods should have the attribute set|
+|final|declares that the class may not be extended|
+
+### Properties of a Class
+
+An user-defined class may have zero ore more functions or variables.
+
+A function may have the following attributes set.
+
+|Name|Description|
+|----|-----------|
+|abstract|declares that the function should be overridden by a class that extends the class|
+|final|declares that the function may not be overridden|
+|static|declares that the function is static|
+|override|declares that the definition of the function is overriding an definition in the extended class (or implemented interface or mixin)|
+
+A variable may have the following attributes set.
+
+|Name|Description|
+|----|-----------|
+|abstract|declares that the variable should be defined in a class that extends the class|
+|static|declares thet tha variable is static|
+
+# Interface
+
+An interface in JSX is similar to that of Java, except for the fact that it may have _abstract_ variables.  All the non-static functions are implicitly marked as _abstract_, and they cannot have bodies.  An interface may _implement_ other intefaces.
+
+# Mixin
+
+Mixin is provided so that implementations can be shared between classes.  Mixins may _implement_ interfaces or other mixins.  It may have functions with body or non-_abstract_ variables.

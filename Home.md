@@ -14,6 +14,8 @@ JSX is a statically-typed, class-based object oriented programming language.  Th
 ## Other Documents
 
 * [Tutorial](http://jsx.github.com/tutorial.html)
+* Using the Source-code Debugger
+* Editor support (vim / emacs)
 * [Using the Profiler](wiki/Using-the-Profiler)
 
 ## Links

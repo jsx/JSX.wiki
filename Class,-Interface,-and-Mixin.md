@@ -74,3 +74,7 @@ An interface in JSX is similar to that of Java, except for the fact that it may 
 # Mixin
 
 Mixin is provided so that implementations can be shared between classes.  Mixins may _implement_ interfaces or other mixins.  It may have functions with body or non-_abstract_ variables.
+
+# Naming Convention
+
+blah blah blah

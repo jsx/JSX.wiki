@@ -52,7 +52,15 @@ A function may have the following attributes set.
 
 ### Member Variable
 
-A member variable may have the following attributes set.
+A member variable is defined in the following form.  For ordinary variables, either the type or the expression should be specified.  For constants, expression is mandatory and type is optional.
+
+    // ordinary variable
+    attribute* var varname [: type][ = expression];
+    
+    // constant
+    static const CONSTNAME [: type] = expression;
+
+An ordinary member variable may have the following attributes set.
 
 |Name|Description|
 |----|-----------|

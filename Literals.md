@@ -8,6 +8,8 @@ Literals of JSX is mostly the same to that of JavaScript.
 |false|a boolean constant|
 |true|a boolean constant|
 
+Contrary to JavaScript, there is no distinction between _undefined_ and _null_.
+
 ## Number Literal
 
 Identical to JavaScript.

@@ -5,8 +5,10 @@ JSX adopts a single-root, single-inheritance class model with support for interf
 A class in JSX have following characteristics.
 
 * all classes derive from the built-in _Object_ class
-* single inheritance using the _extend_ keyword
-* more than one interfaces and mixins can be _implemented_
+* single inheritance using the _extends_ keyword
+* more than one interfaces and mixins can be implemented using the _implements_ keyword
+
+For example, "class E extends A implements C, D" means: C can override members of A (*1), D can override members of the production of *1 (*2), and that E can override members of the production of *2.
 
 A class may have the following attributes set.
 

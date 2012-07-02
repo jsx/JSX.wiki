@@ -4,6 +4,7 @@ This wiki supplements the documents of JSX available on [jsx.github.com](http://
 
 * [Built-in Types](wiki/Built-in-Types)
 * [Operators](wiki/Operators)
+* Expressions and Statements
 * [Class, Interface, and Mixin](wiki/Class,-Interface,-and-Mixin)
 * [Templates](wiki/Templates)
 

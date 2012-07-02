@@ -9,6 +9,7 @@ This wiki supplements the documents of JSX available on [jsx.github.com](http://
 JSX is a statically-typed, class-based object oriented programming language.  The language is almost identical to JavaScript (ECMA-262 3rd edition) at the level of primitive types, operators, expressions and statements.
 
 * [Built-in Types](wiki/Built-in-Types)
+* [Literals](wiki/Literals)
 * [Operators](wiki/Operators)
 * Expressions and Statements
 * Functions

@@ -26,6 +26,10 @@ The types below are the built-in object types of JSX.  Objects types are nullabl
 * Object
 * Array.&lt;T>
 * Map.&lt;T>
+* Boolean
+* Number
+* String
+* Function
 * JSX
 
 ## Variant Type

@@ -29,15 +29,15 @@ The table below lists the operators supported by JSX.
 |~x|_int_|_number_ or _int_||
 |! x|_boolean_|any||
 |typeof x|_boolean_|_variant_||
-|x * y|_number_ or _int_|_number_ or _int_|_int_ is returned if both operands are _int_|
-|x / y|_number_ or _int_|_number_ or _int_|_int_ is returned if both operands are _int_|
-|x % y|_number_|_number_ or _int_||
-|x + y|_string_|_string_||
-|x + y|_number_ or _int_|_number_ or _int_|_int_ is returned if both operands are _int_|
-|x - y|_number_ or _int_|_number_ or _int_|_int_ is returned if both operands are _int_|
-|x &lt;&lt; y|_int_|_number_ or _int_||
-|x >> y|_int_|_number_ or _int_||
-|x >>> y|_int_|_number_ or _int_||
+|x * y|_number_ or _int_|_number_, _int_, _Number_|_int_ is returned if both operands are _int_|
+|x / y|_number_ or _int_|_number_, _int_, _Number_|_int_ is returned if both operands are _int_|
+|x % y|_number_|_number_, _int_, _Number_||
+|x + y|_string_|_string_ or _String_||
+|x + y|_number_ or _int_|_number_, _int_, _Number_|_int_ is returned if both operands are _int_|
+|x - y|_number_ or _int_|_number_, _int_, _Number_|_int_ is returned if both operands are _int_|
+|x &lt;&lt; y|_int_|_number_, _int_, _Number_||
+|x >> y|_int_|_number_, _int_, _Number_||
+|x >>> y|_int_|_number_, _int_, _Number_||
 |x &lt; y|_boolean_|_number_, _int_, _string_||
 |x &lt;= y|_boolean_|_number_, _int_, _string_||
 |x > y|_boolean_|_number_, _int_, _string_||
@@ -45,9 +45,9 @@ The table below lists the operators supported by JSX.
 |x in y|_boolean_|x: _string_, y: Map.&lt;T>||
 |x == y|_boolean_|_boolean_, _number_, _int_, _string_, _Object_||
 |x != y|_boolean_|_boolean_, _number_, _int_, _string_, _Object_||
-|x & y|_int_|_number_ or _int_||
-|x ^ y|_int_|_number_ or _int_||
-|x &#124; y|_int_|_number_ or _int_||
+|x & y|_int_|_number_, _int_, _Number_||
+|x ^ y|_int_|_number_, _int_, _Number_||
+|x &#124; y|_int_|_number_, _int_, _Number_||
 |x && y|_boolean_|any||
 |x &#124;&#124; y|_boolean_|any||
 |x ? y : z|typeof y||returned types of y and z should be equal|

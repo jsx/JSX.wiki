@@ -36,3 +36,12 @@ Identical to JavaScript.
         sum += e;
     });
     log sum; // 6
+    
+    // short-handed
+    var sum = 0;
+    [ 1, 2, 3 ].forEach((e) -> { sum += e; });
+    log sum; // 6
+    
+    // short-handed, single-statement function expression
+    var s = "a0b1c".replace(/[a-z]/, (ch) -> ch.toUpperCase(ch));
+    log s; // A0B1C

@@ -43,5 +43,5 @@ Identical to JavaScript.
     log sum; // 6
     
     // short-handed, single-statement function expression
-    var s = "a0b1c".replace(/[a-z]/, (ch) -> ch.toUpperCase(ch));
+    var s = "a0b1c".replace(/[a-z]/, (ch) -> ch.toUpperCase());
     log s; // A0B1C

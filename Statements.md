@@ -1,3 +1,10 @@
+Following types of statements are supported by JSX.  The differences from JavaScript are:
+
+* block statements cannot have labels
+* the introduction of _super_(...) statement
+* _delete_ is a statement instead of an expression
+* argument of _catch_ statement can be typed, and thus the statement is nestable
+
 |Statement|Description|
 |---------|-----------|
 |;|empty statement|

@@ -19,7 +19,7 @@ A class may have the following attributes set.
 
 An user-defined class may have zero ore more functions or variables.
 
-### Functions
+### Member Function
 
 A function may have the following attributes set.
 
@@ -30,9 +30,9 @@ A function may have the following attributes set.
 |static|declares that the function is static|
 |override|declares that the definition of the function is overriding an definition in the extended class (or implemented interface or mixin).  A function overriding an existing function should have the attribute set|
 
-### Variables
+### Member Variable
 
-A variable may have the following attributes set.
+A member variable may have the following attributes set.
 
 |Name|Description|
 |----|-----------|

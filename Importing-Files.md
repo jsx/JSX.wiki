@@ -1,4 +1,4 @@
-A source file may refer to the classes defined in other source files by importing the files.  The _import_ statement has several variations.
+By using the _import_ statement, it is possible to refer to classes defined in other source files.  The statement has several variations.
 
     // import all classes that do not start with "_" from "a.jsx"
     import "a.jsx";

@@ -1,4 +1,4 @@
-By using the _import_ statement, it is possible to refer to classes defined in other source files.  The statement has several variations.
+By using the _import_ statement, it is possible to refer to classes defined in other source files.  The statement has several variations.  All the import statement must appear before the first class (or interface or mixin) declaration.
 
     // import all classes that do not start with "_" from "a.jsx"
     import "a.jsx";

@@ -10,9 +10,10 @@ Feel free to add your examples or articles which introduces your examples. It wi
 * [A Canvas2d Animation](http://blog.livedoor.jp/xaicron/archives/53935413.html)
 * [A Toon Shader with WebGL](http://jsdo.it/totetero/jsxtest)
 
-## Mathematics
+## Algorithms and Mathematics
 
 * [Random Generator with Mersenne Twister](https://github.com/jsx/jsx-random-generator)
+* [TimSort (kind of stable sort)](https://github.com/gfx/jsx-stable-sort)
 * [DFT: Discrete Fourier Transform](http://blog.mesh.cx/2012/06/jsxdft_15.html)
 
 ## Benchmarks
@@ -26,3 +27,4 @@ Feel free to add your examples or articles which introduces your examples. It wi
 * [jsx.vim](https://github.com/jsx/jsx.vim) - vim support for JSX
 * [TextMate Bundle for JSX](https://github.com/andrespagella/JSX-TextMate-Bundle)
 * [JSX support for Sprockets](https://github.com/uu59/sprockets-jsx) ([gem](http://rubygems.org/gems/sprockets-jsx))
+* [jsdo.it/JSX](http://jsdo.it/tag/jsx)

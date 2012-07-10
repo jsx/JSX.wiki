@@ -71,7 +71,7 @@ The conversion rules between primitive types are defined as follows.  If the sou
 |boolean|int|same as above|
 |boolean|string|"false" if false, "true" if true|
 |number|boolean|false if 0 or NaN, otherwise true|
-|number|int|fractional part is removed, becomes 0 if NaN, may get rounded to between -2^31 and 2^31-1|
+|number|int|fractional part is removed, becomes 0 if NaN, may get rounded to between -2<sup>31</sup> and 2<sup>31</sup>-1|
 |number|string|converted to string representation|
 |int|boolean|false if 0, otherwise true|
 |int|number|converted to number of same value|

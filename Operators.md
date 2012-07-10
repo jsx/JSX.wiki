@@ -80,9 +80,9 @@ The conversion rules between primitive types are defined as follows.  If the sou
 |string|number|0 if the string is empty, a number if the string can be parsed as a string, otherwise NaN|
 |string|int|equivalent to: _as number as int_|
 
-### Conversion from Variant using the _As_ Operator
-
 The result of conversion from a variant type depends on the result of the _typeof_ operator applied to the variant.
+
+### Conversion from Variant using the _As_ Operator
 
 |Result of _typeof(variant)_|Destination Type|Result|
 |---------------|----------------|------|

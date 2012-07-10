@@ -65,7 +65,7 @@ The conversion rules between primitive types are defined as follows.  If the sou
 
 The result of conversion from a variant type depends on the result of the _typeof_ operator applied to the variant.
 
-Down-casting of object types returns a reference to the casted object if successful, otherwise null.
+Down-casting of an object type returns a reference to the casted object if successful, otherwise null.
 
 ### Conversion between Primitive Types using the _As_ Operator
 

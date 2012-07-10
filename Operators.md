@@ -56,3 +56,43 @@ The table below lists the operators supported by JSX.
 |x = y|typeof x||type of y should be convertible to type of x|
 |x _op_= y|typeof x|same as _op_, except that x cannot be a wrapper object|_op_ can be any of: * / % + - &lt;&lt; >> >>> & ^ &#124;|
 |x, y|typeof y|||
+
+## _As_ Operator
+
+The _as_ operator is used for: conversion between primitive types (including Nullable and variant), down-casting of object types.
+
+The conversion rules between primitive types are defined as follows.  If the source type is a Nullable type and if the value is null, a run-time exception is raised under debug builds.  The behavior is unspecified for release builds.
+
+### Conversion between Primitive Types using the _As_ Operator
+
+|Source Type|Destination Type|Result|
+|-----------|----------------|------|
+|boolean|number|0 if false, 1 if true|
+|boolean|int|same as above|
+|boolean|string|"false" if false, "true" if true|
+|number|boolean|false if 0 or NaN, otherwise true|
+|number|int|fractional part is removed, becomes 0 if NaN, may get rounded to between -2^31 and 2^31-1|
+|number|string|converted to string representation|
+|int|boolean|false if 0, otherwise true|
+|int|number|converted to number of same value|
+|int|string|converted to string representation|
+|string|boolean|false if the string is empty, otherwise true|
+|string|number|0 if the string is empty, a number if the string can be parsed as a string, otherwise NaN|
+|string|int|equivalent to: _as number as int_|
+
+### Conversion from Variant using the _As_ Operator
+
+|typeof(variant)|Destination Type|Result|
+|---------------|----------------|------|
+|"undefined"|boolean|false|
+|"undefined"|number|NaN|
+|"undefined"|int|0|
+|"undefined"|string|"undefined"|
+|"null"|boolean|false|
+|"null"|number|0|
+|"null"|int|0|
+|"null"|string|"null"|
+|"boolean"|any|equivalent to the result of: _boolean as type_|
+|"number"|any|equivalent to the result of: _number as type_|
+|"string"|any|equivalent to the result of: _string as type_|
+|"object"|any|depends on the actual type of the value|

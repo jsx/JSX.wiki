@@ -84,7 +84,7 @@ The conversion rules between primitive types are defined as follows.  If the sou
 
 The result of conversion from a variant type depends on the result of the _typeof_ operator applied to the variant.
 
-|typeof(variant)|Destination Type|Result|
+|Result of _typeof(variant)_|Destination Type|Result|
 |---------------|----------------|------|
 |"undefined"|boolean|false|
 |"undefined"|number|NaN|

@@ -50,6 +50,11 @@ Identical to JavaScript.
 
 A statement starting with _function_ is parsed as inner function declaration, as is by JavaScript.  Surround function declaration with _()_ if your intention is to create an anonymous function and call it immediately.
 
+    // inner function declaration (when used within a function declaration)
+    function innerFunc() : void {
+        ...;
+    }
+
     // create an anonymous function and execute immediately
     (function () : void {
         ...;

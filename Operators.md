@@ -96,8 +96,8 @@ Down-casting of object types returns a reference to the casted object if success
 |"null"|number|0|
 |"null"|int|0|
 |"null"|string|"null"|
-|"boolean"|any|equivalent to the result of: _boolean as type_|
-|"number"|any|equivalent to the result of: _number as type_|
-|"string"|any|equivalent to the result of: _string as type_|
-|"object"|primitive type|depends on the actual type of the value|
-|"object"|object type|reference to the object if the value is an object of the specified type, otherwise null|
+|"boolean"|any primitive type|equivalent to the result of: _boolean as type_|
+|"number"|any primitive type|equivalent to the result of: _number as type_|
+|"string"|any primitive type|equivalent to the result of: _string as type_|
+|"object"|any primitive type|depends on the actual type of the value|
+|"object"|any object type|reference to the object if the value is an object of the specified type, otherwise null|

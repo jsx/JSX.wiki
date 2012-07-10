@@ -48,4 +48,11 @@ Identical to JavaScript.
     var s = "a0b1c".replace(/[a-z]/g, (ch) -> ch.toUpperCase());
     log s; // A0B1C
 
+A statement starting with _function_ is parsed as inner function declaration, as is by JavaScript.  Surround function declaration with _()_ if your intention is to create an anonymous function and call it immediately.
+
+    // create an anonymous function and execute immediately
+    (function () : void {
+        ...;
+    })();
+
 See also: _Member Function_ in [Class, Interface, and Mixin](Class,-Interface,-and-Mixin).

@@ -63,6 +63,10 @@ The _as_ operator is used for: conversion between primitive types (including Nul
 
 The conversion rules between primitive types are defined as follows.  If the source type is a Nullable type and if the value is null, a run-time exception is raised under debug builds.  The behavior is unspecified for release builds.
 
+The result of conversion from a variant type depends on the result of the _typeof_ operator applied to the variant.
+
+Down-casting of object types returns a reference to the casted object if successful, otherwise null.
+
 ### Conversion between Primitive Types using the _As_ Operator
 
 |Source Type|Destination Type|Result|
@@ -79,8 +83,6 @@ The conversion rules between primitive types are defined as follows.  If the sou
 |string|boolean|false if the string is empty, otherwise true|
 |string|number|0 if the string is empty, a number if the string can be parsed as a string, otherwise NaN|
 |string|int|equivalent to: _as number as int_|
-
-The result of conversion from a variant type depends on the result of the _typeof_ operator applied to the variant.
 
 ### Conversion from Variant using the _As_ Operator
 

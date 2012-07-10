@@ -8,7 +8,7 @@ This page explains the types of JSX.
 * (int)
 
 Primitive types are non-nullable.
-'Int' exists as a type, but would be equal to or slower than using 'number' (the definition of 'int' is: a number with fraction part == 0 (if it is not NaN nor Infinity), guaranteed to hold a 'number' without fractional part between -2^31 to 2^31-1).
+'Int' exists as a type, but would be equal to or slower than using 'number' (the definition of 'int' is: a number with fraction part == 0 (if it is not NaN nor Infinity), guaranteed to hold a 'number' without fractional part between -2<sup>31</sup> to 2<sup>31</sup>-1).
 
 ## Nullable primitive types
 

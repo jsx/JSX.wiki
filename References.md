@@ -1,5 +1,3 @@
-References related to JSX
-
 ## JavaScript (ECMAScript)
 
 Being a derivation, the statements, expressions, and APIs of built-in objects supported by JSX are very similar to that of JavaScript (also known as ECMAScript).  If you are unfamiliar with JavaScript, it would be worthwhile to take a look at the documents describing the JavaScript programming language.

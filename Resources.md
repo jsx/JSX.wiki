@@ -9,6 +9,7 @@ Feel free to add your examples or articles which introduces your examples. It wi
 * [Mandelbrot Set with Canvas2D](http://d.hatena.ne.jp/Vieno/20120607/1339096872)
 * [A Canvas2d Animation](http://blog.livedoor.jp/xaicron/archives/53935413.html)
 * [A Toon Shader with WebGL](http://jsdo.it/totetero/jsxtest)
+* [SuperKingyoSukui - a game using WebGL](https://github.com/thaga/SuperKingyoSukui-JSX)
 
 ## Algorithms and Mathematics
 

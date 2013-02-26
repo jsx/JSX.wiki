@@ -26,8 +26,8 @@ Feel free to add your examples or articles which introduces your examples. It wi
 * [jsx.vim](https://github.com/jsx/jsx.vim) - vim support for JSX
 * [TextMate Bundle for JSX](https://github.com/andrespagella/JSX-TextMate-Bundle)
 * [JSX support for Sprockets](https://github.com/uu59/sprockets-jsx) ([gem](http://rubygems.org/gems/sprockets-jsx))
-* [jsdo.it/JSX](http://jsdo.it/tag/jsx)
-  * [Curvature Sakura](http://jsdo.it/sasaplus1/yREo) canvas2d with textures
+* [jsdo.it/JSX](http://jsdo.it/tag/jsx) - JavaScript/AltJS/HTML5 playground
+  * [Curvature Sakura](http://jsdo.it/sasaplus1/yREo)
   * [A Toon Shader with WebGL](http://jsdo.it/totetero/jsxtest)
   * [Particle Stream](http://jsdo.it/akm2/oioE)
   * [tri trick](http://jsdo.it/totetero/tritrick)

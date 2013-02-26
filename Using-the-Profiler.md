@@ -20,7 +20,7 @@ The code will post the gathered profile after 10 seconds (10,000 milliseconds) t
 
 ## 3. run the profile server
 
-    % make server
+    % make server PORT=5000
 
 ## 4. run your application
 

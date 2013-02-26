@@ -14,6 +14,7 @@ Feel free to add your examples or articles which introduces your examples. It wi
 * [Random Generator with Mersenne Twister](https://github.com/jsx/jsx-random-generator)
 * [TimSort (kind of stable sort)](https://github.com/gfx/jsx-stable-sort)
 * [DFT: Discrete Fourier Transform](http://blog.mesh.cx/2012/06/jsxdft_15.html)
+* [Octavia - full text search engine](https://github.com/shibukawa/oktavia/) 
 
 ## Benchmarks
 

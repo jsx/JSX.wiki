@@ -4,11 +4,9 @@ Feel free to add your examples or articles which introduces your examples. It wi
 
 ## Graphics
 
-* [Curvature Sakura](http://jsdo.it/sasaplus1/yREo) canvas2d with textures
 * [Mandelbrot Set with WebGL](http://d.hatena.ne.jp/santarh/20120607/1339092287)
 * [Mandelbrot Set with Canvas2D](http://d.hatena.ne.jp/Vieno/20120607/1339096872)
 * [A Canvas2d Animation](http://blog.livedoor.jp/xaicron/archives/53935413.html)
-* [A Toon Shader with WebGL](http://jsdo.it/totetero/jsxtest)
 * [SuperKingyoSukui - a game using WebGL](https://github.com/thaga/SuperKingyoSukui-JSX)
 
 ## Algorithms and Mathematics
@@ -29,3 +27,13 @@ Feel free to add your examples or articles which introduces your examples. It wi
 * [TextMate Bundle for JSX](https://github.com/andrespagella/JSX-TextMate-Bundle)
 * [JSX support for Sprockets](https://github.com/uu59/sprockets-jsx) ([gem](http://rubygems.org/gems/sprockets-jsx))
 * [jsdo.it/JSX](http://jsdo.it/tag/jsx)
+  * [Curvature Sakura](http://jsdo.it/sasaplus1/yREo) canvas2d with textures
+  * [A Toon Shader with WebGL](http://jsdo.it/totetero/jsxtest)
+  * [Particle Stream](http://jsdo.it/akm2/oioE)
+  * [tri trick](http://jsdo.it/totetero/tritrick)
+  * [smartphone game controller 1](http://jsdo.it/totetero/ctrl1)
+  * [smartphone game controller 2](http://jsdo.it/totetero/ctrl2)
+  * [miniascape with water](http://jsdo.it/totetero/hknwWater)
+  * [action game with enchant.js](http://jsdo.it/nishink/4ATV)
+  * [UI event throttle](http://jsdo.it/__gfx__/throttle)
+  * [Bullet game](http://jsdo.it/__gfx__/bullet)

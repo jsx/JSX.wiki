@@ -26,14 +26,16 @@ Feel free to add your examples or articles which introduces your examples. It wi
 * [jsx.vim](https://github.com/jsx/jsx.vim) - vim support for JSX
 * [TextMate Bundle for JSX](https://github.com/andrespagella/JSX-TextMate-Bundle)
 * [JSX support for Sprockets](https://github.com/uu59/sprockets-jsx) ([gem](http://rubygems.org/gems/sprockets-jsx))
-* [jsdo.it/JSX](http://jsdo.it/tag/jsx) - JavaScript/AltJS/HTML5 playground
+* [jsdo.it/JSX](http://jsdo.it/tag/jsx) - JavaScript/HTML5/AltJS playground
+  * [Tri trick](http://jsdo.it/totetero/tritrick)
+  * [Smartphone game controller 1](http://jsdo.it/totetero/ctrl1)
+  * [Smartphone game controller 2](http://jsdo.it/totetero/ctrl2)
+  * [Miniascape with water](http://jsdo.it/totetero/hknwWater)
   * [Curvature Sakura](http://jsdo.it/sasaplus1/yREo)
-  * [A Toon Shader with WebGL](http://jsdo.it/totetero/jsxtest)
+  * [Toon shader with WebGL](http://jsdo.it/totetero/jsxtest)
+  * [Action game with enchant.js 1](http://jsdo.it/nishink/4ATV)
+  * [Action game with enchant.js 2](http://jsdo.it/nishink/qbNo)
   * [Particle Stream](http://jsdo.it/akm2/oioE)
-  * [tri trick](http://jsdo.it/totetero/tritrick)
-  * [smartphone game controller 1](http://jsdo.it/totetero/ctrl1)
-  * [smartphone game controller 2](http://jsdo.it/totetero/ctrl2)
-  * [miniascape with water](http://jsdo.it/totetero/hknwWater)
-  * [action game with enchant.js](http://jsdo.it/nishink/4ATV)
+  * [Particle swarm optimization](http://jsdo.it/shogo82148/oQ0h)
   * [UI event throttle](http://jsdo.it/__gfx__/throttle)
   * [Bullet game](http://jsdo.it/__gfx__/bullet)

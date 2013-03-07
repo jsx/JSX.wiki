@@ -20,6 +20,7 @@ Feel free to add your examples or articles which introduces your examples. It wi
 
 * [AOBench on JSX](http://kioku.sys-k.net/aobench_jsx/)
 * [SunSpider Benchmark on JSX](https://github.com/mzp/sunspider-jsx)
+* [V8Bench on JSX](https://github.com/jsx/jsx-v8bench)
 
 ## Other resources
 

@@ -32,7 +32,7 @@ __export__ class ExportedClass {
 }
 ```
 
-_Main.main(args : string[]) and _Test.test*() are automatically marked as __export__.
+_\_Main.main(args : string[])_ and _\_Test.test*()_ are automatically marked as \_\_export\_\_.
 
 ## Obtaining a JSX Class from JavaScript
 

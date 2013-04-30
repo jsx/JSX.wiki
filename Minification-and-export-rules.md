@@ -11,7 +11,7 @@ jsx --release --minify myapp.jsx
 ```
 ## Exporting classes and functions
 
-It is possible to export a JSX class to JavaScript by using the _export_ attribute.
+It is possible to export a JSX class to JavaScript by using the _export_ attribute.  Exported functions cannot be overloaded; others should be marked as _noexport_.
 
 ```
 // the class is exported

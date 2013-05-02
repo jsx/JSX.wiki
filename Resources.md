@@ -15,6 +15,7 @@ Feel free to add your examples or articles which introduces your examples. It wi
 * [TimSort (kind of stable sort)](https://github.com/jsx/mizuki), available from `mizuki/utility.jsx`
 * [DFT: Discrete Fourier Transform](http://blog.mesh.cx/2012/06/jsxdft_15.html)
 * [Octavia - full text search engine](https://github.com/shibukawa/oktavia/) and its introduction by the author: [Full Text Search Engine on JS](http://blog2.shibu.jp/2013/02/11/full_text_search_engine_on_js.html)
+* [MVQ - Matrix, Vector and Quaternion](https://github.com/thaga/mvq.jsx)
 
 ## Benchmarks
 

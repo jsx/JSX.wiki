@@ -1,4 +1,4 @@
-This wiki supplements the documents of JSX available on [jsx.github.com](http://jsx.github.com/).
+This wiki supplements the documents of JSX available on [jsx.github.io](http://jsx.github.io/).
 
 * [Slides](wiki/Slides) - presentation slides
 * [Resources](wiki/Resources) - articles, examples, and other resources

@@ -28,6 +28,7 @@ Feel free to add your examples or articles which introduces your examples. It wi
 * [jsx-mode.el](https://github.com/jsx/jsx-mode.el) - emacs major mode for JSX
 * [jsx.vim](https://github.com/jsx/jsx.vim) - vim support for JSX
 * [TextMate Bundle for JSX](https://github.com/andrespagella/JSX-TextMate-Bundle)
+* [grunt-jsx](https://github.com/yosuke-furukawa/grunt-jsx)
 * [JSX support for Sprockets](https://github.com/uu59/sprockets-jsx) ([gem](http://rubygems.org/gems/sprockets-jsx))
 * [jsdo.it/JSX](http://jsdo.it/tag/jsx) - JavaScript/HTML5/AltJS playground
   * [Tri trick](http://jsdo.it/totetero/tritrick)

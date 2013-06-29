@@ -1,8 +1,8 @@
 ## Editors that support JSX syntax highlighting
 
 * [Emacs](http://d.hatena.ne.jp/a_bicky/20120617/1339920687)
-* [vim](https://github.com/jsx/jsx.vim)
-* [vim](http://d.hatena.ne.jp/osyo-manga/20120615/1339712138)
+* [jsx.vim](https://github.com/jsx/jsx.vim)
+* [neocomplecache-jsx](http://d.hatena.ne.jp/osyo-manga/20120615/1339712138)
 
 Please add links if you are aware of other editors that support JSX.
 

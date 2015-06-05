@@ -3,6 +3,7 @@
 * [Emacs](http://d.hatena.ne.jp/a_bicky/20120617/1339920687)
 * [jsx.vim](https://github.com/jsx/jsx.vim)
 * [neocomplecache-jsx](http://d.hatena.ne.jp/osyo-manga/20120615/1339712138)
+* [Webstorm](http://blog.jetbrains.com/webstorm/2014/10/webstorm-9-released-meteor-support-react-and-jsx-gulp-integration-and-more/)
 
 Please add links if you are aware of other editors that support JSX.
 
